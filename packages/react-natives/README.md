@@ -9,7 +9,7 @@
 
 ---
 
-## Release Notes (v2.2.1)
+## Release Notes (v2.3.0)
 
 ### What was updated
 
