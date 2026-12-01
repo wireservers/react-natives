@@ -4118,6 +4118,58 @@ export default function CalendarExample() {
   },
 
   {
+    slug: 'masked-input',
+    name: 'Masked Input',
+    description: 'A password-style input whose real value can be revealed for a limited time. The reveal button can be bound to security roles.',
+    whenToUse: 'Use MaskedInput for secrets such as API keys, account numbers or tokens that some users may briefly view.',
+    category: 'Form Controls',
+    importCode: "import { MaskedInput, MaskedInputField, MaskedInputReveal } from '@wireservers/react-natives';",
+    props: [
+      { name: 'revealDuration', type: 'number', default: '3000', description: 'Milliseconds the real value stays visible after reveal.' },
+      { name: 'revealRoles', type: 'string[]', description: 'Roles allowed to reveal (any match, case-insensitive). Omit to allow everyone.' },
+      { name: 'userRoles', type: 'string[]', description: "The current user's roles." },
+      { name: 'canReveal', type: 'boolean', description: 'Explicit permission result; overrides revealRoles/userRoles.' },
+      { name: 'unauthorizedBehavior', type: "'hide' | 'disable'", default: "'hide'", description: 'Hide or disable the reveal button when not permitted.' },
+      { name: 'onReveal', type: '() => void', description: 'Called when the value is revealed.' },
+      { name: 'onHide', type: '() => void', description: 'Called when the value is masked again.' },
+      { name: 'size', type: "'sm' | 'md' | 'lg'", default: "'md'", description: 'Input size.' },
+      { name: 'isDisabled', type: 'boolean', default: 'false', description: 'Disables input and reveal.' },
+    ],
+    subComponents: [
+      { name: 'MaskedInputField', props: [{ name: 'className', type: 'string', description: 'Classes for the text input.' }] },
+      { name: 'MaskedInputReveal', props: [
+        { name: 'showCountdown', type: 'boolean', default: 'true', description: 'Show seconds remaining while revealed.' },
+        { name: 'showLabel', type: 'string', default: "'Show'", description: 'Label when masked.' },
+        { name: 'hideLabel', type: 'string', default: "'Hide'", description: 'Label when revealed.' },
+      ] },
+    ],
+    bestPractices: ['Also enforce the role on the server; masking only hides the value on screen.', 'Use onReveal to audit who viewed a secret.'],
+    accessibility: 'The reveal button announces its state and the seconds remaining; it is labeled as not permitted when disabled by role.',
+    relatedComponents: ['password-input', 'input'],
+  },
+
+  {
+    slug: 'nutrition-label',
+    name: 'Nutrition Label',
+    description: 'An FDA-compliant Nutrition Facts panel (21 CFR 101.9). Pass raw per-serving amounts; FDA rounding and current %Daily Values are applied automatically.',
+    whenToUse: 'Use NutritionLabel to display the US Nutrition Facts panel for a food product or recipe.',
+    category: 'Data Display',
+    importCode: "import { NutritionLabel } from '@wireservers/react-natives';",
+    props: [
+      { name: 'servingSize', type: 'string', required: true, description: 'Household measure and metric amount, e.g. "1 cup (240g)".' },
+      { name: 'servingsPerContainer', type: 'string | number', description: 'Servings per container, e.g. 4 or "About 4".' },
+      { name: 'calories', type: 'number', required: true, description: 'Raw calories per serving; FDA rounding is applied.' },
+      { name: 'nutrients', type: 'NutrientValues', required: true, description: 'Raw amounts per serving in g / mg / mcg. Omitted mandatory nutrients display as 0.' },
+      { name: 'showProteinDV', type: 'boolean', default: 'false', description: 'Show protein %DV (required only with a protein claim or for children under 4).' },
+      { name: 'size', type: "'sm' | 'md' | 'lg'", default: "'md'", description: 'Overall label size.' },
+      { name: 'className', type: 'string', description: 'NativeWind classes for the container.' },
+    ],
+    bestPractices: ['Pass unrounded lab or recipe values; the component applies FDA rounding.', 'Do not restyle colors: black on white is required by 21 CFR 101.9(d)(1)(i).'],
+    accessibility: 'Each nutrient row has an accessibility label with its amount and percent Daily Value.',
+    relatedComponents: ['table', 'stat'],
+  },
+
+  {
     slug: 'stat',
     name: 'Stat',
     description: 'A compound component for displaying statistics with a label, number, help text, and trend arrow.',

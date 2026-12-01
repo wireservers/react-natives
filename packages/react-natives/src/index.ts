@@ -953,6 +953,24 @@ export type {
   PasswordInputContextValue,
 } from './password-input';
 
+// MaskedInput
+export {
+  MaskedInput,
+  MaskedInputProvider,
+  useMaskedInputContext,
+  MaskedInputField,
+  MaskedInputReveal,
+  resolveCanReveal,
+} from './masked-input';
+export type {
+  MaskedInputProps,
+  MaskedInputFieldProps,
+  MaskedInputRevealProps,
+  MaskedInputSize,
+  MaskedInputContextValue,
+  MaskedInputRevealPermission,
+} from './masked-input';
+
 // SearchInput
 export {
   SearchInput,
@@ -1120,3 +1138,22 @@ export {
   replaceHue,
   hueToHex,
 } from './color-picker';
+
+// Nutrition Label (FDA 21 CFR 101.9)
+export {
+  NutritionLabel,
+  buildNutritionRows,
+  formatAmount,
+  percentDailyValue,
+  roundCalories,
+  DAILY_VALUES,
+  NUTRITION_FOOTNOTE,
+} from './nutrition-label';
+export type {
+  NutritionLabelProps,
+  NutritionLabelSize,
+  NutrientKey,
+  NutrientValues,
+  NutritionRow,
+  DailyValueMap,
+} from './nutrition-label';

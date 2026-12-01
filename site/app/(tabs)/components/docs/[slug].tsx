@@ -50,6 +50,8 @@ const exampleLoaders: Record<string, () => Promise<ExampleModule>> = {
   skeleton: () => import('@/components/docs/examples/skeleton-examples'),
   empty: () => import('@/components/docs/examples/empty-examples'),
   stat: () => import('@/components/docs/examples/stat-examples'),
+  'masked-input': () => import('@/components/docs/examples/masked-input-examples'),
+  'nutrition-label': () => import('@/components/docs/examples/nutrition-label-examples'),
   kbd: () => import('@/components/docs/examples/kbd-examples'),
   code: () => import('@/components/docs/examples/code-examples'),
   blockquote: () => import('@/components/docs/examples/blockquote-examples'),

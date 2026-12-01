@@ -9,12 +9,12 @@
 
 ---
 
-## Release Notes (v2.2.0)
+## Release Notes (v2.2.1)
 
 ### What was updated
 
-- New `ThemeScope` component: wrap a subtree with `<ThemeScope vars={vars({...})}>` and the theme also reaches portaled overlays (`Drawer`, `FormDrawer`, `Modal`, `ActionSheet`, `AlertDialog`, `Popover`, `Menu`, `Select`, `DatePicker`, `ColorPicker`), which previously lost ancestor theme variables on web.
-- `FormDrawer`/`DrawerShell` now use theme tokens instead of a hardcoded dark header and border, so they follow light/dark and custom themes.
+- New `NutritionLabel` component: an FDA-compliant (21 CFR 101.9) Nutrition Facts panel with automatic FDA rounding and current Daily Values, plus a `dailyValues` override.
+- New `MaskedInput` component: a password-style input with a timed reveal button that can be bound to security roles.
 
 ### Changelog
 

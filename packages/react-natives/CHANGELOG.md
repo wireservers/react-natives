@@ -7,6 +7,15 @@ Versioning: [Semantic Versioning](https://semver.org/)
 
 ---
 
+## [2.2.1] - 2026-12-01
+
+### Added
+
+- `NutritionLabel`: US Nutrition Facts panel conforming to FDA 21 CFR 101.9 (2020+ format). Pass raw per-serving amounts; FDA rounding and current Daily Values are applied. Optional `dailyValues` override (e.g. loaded from a database) and `showProteinDV`. Helpers `buildNutritionRows`, `formatAmount`, `percentDailyValue`, `roundCalories`, `DAILY_VALUES` are exported.
+- `MaskedInput` (`MaskedInputField`, `MaskedInputReveal`): password-style input whose value can be revealed for `revealDuration` ms with a countdown. The reveal button can be bound to security roles via `revealRoles` + `userRoles`, or `canReveal`; unauthorized users get a hidden or disabled button, and revoking access re-masks immediately. `resolveCanReveal` is exported.
+
+---
+
 ## [2.2.0] - 2026-10-25
 
 ### Added
