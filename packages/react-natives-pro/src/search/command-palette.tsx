@@ -1,6 +1,6 @@
 import React from 'react';
 import { Modal, Platform, Pressable, ScrollView, Text, TextInput, View } from 'react-native';
-import { ThemeScopeBridge } from '@wireservers/react-natives';
+import { ThemeScopeBridge } from '@wireservers-ui/react-natives';
 import { WithLicenseWatermark } from '../licensing/watermark';
 import { highlightSegments, moveActiveIndex, rankItems, type RankableItem } from './fuzzy';
 

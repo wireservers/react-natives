@@ -5,7 +5,7 @@ import {
   type DataGridColumn,
   type DataGridProps,
   type DataGridSort,
-} from '@wireservers/react-natives';
+} from '@wireservers-ui/react-natives';
 
 export interface BuildCsvOptions {
   columns: DataGridColumn[];

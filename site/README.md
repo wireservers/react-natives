@@ -23,7 +23,7 @@ This template combines:
 - `expo` / `react-native`
 - `expo-router`
 - `nativewind` + `tailwindcss`
-- `@wireservers/react-natives`
+- `@wireservers-ui/react-natives`
 - `typescript`
 
 ## Project structure

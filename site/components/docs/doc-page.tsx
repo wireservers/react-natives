@@ -1,7 +1,7 @@
 import React, { useMemo, useState } from 'react';
 import { View, Text, ScrollView, Pressable, useWindowDimensions } from 'react-native';
 import { useRouter } from 'expo-router';
-import { ThemeScope } from '@wireservers/react-natives';
+import { ThemeScope } from '@wireservers-ui/react-natives';
 import { Footer } from '@/components/footer';
 import { CodeBlock } from './code-block';
 import { PropsTable } from './props-table';

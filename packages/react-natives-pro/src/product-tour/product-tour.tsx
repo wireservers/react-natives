@@ -1,6 +1,6 @@
 import React from 'react';
 import { Modal, Platform, Pressable, Text, View, useWindowDimensions } from 'react-native';
-import { ThemeScopeBridge } from '@wireservers/react-natives';
+import { ThemeScopeBridge } from '@wireservers-ui/react-natives';
 import { WithLicenseWatermark } from '../licensing/watermark';
 import {
   arrowOffset,

@@ -3,7 +3,7 @@ import { View } from 'react-native';
 import { ExampleSection } from '../example-section';
 import { VariantPicker } from '../variant-picker';
 import { useExampleCode } from '../example-code-context';
-import { NutritionLabel } from '@wireservers/react-natives';
+import { NutritionLabel } from '@wireservers-ui/react-natives';
 
 const sizes = ['sm', 'md', 'lg'] as const;
 
@@ -27,7 +27,7 @@ const sample = {
 export default function NutritionLabelExamples() {
   const [size, setSize] = useState<string>('md');
 
-  useExampleCode(`import { NutritionLabel } from '@wireservers/react-natives';
+  useExampleCode(`import { NutritionLabel } from '@wireservers-ui/react-natives';
 
 export default function Example() {
   return (

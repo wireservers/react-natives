@@ -4,7 +4,7 @@ import { Pressable, Text, View } from "react-native";
 import {
   type DataGridColumn,
   type DataGridSort,
-} from "@wireservers/react-natives";
+} from "@wireservers-ui/react-natives";
 import {
   DataGridPro,
   DateRangePicker,

@@ -1,7 +1,7 @@
 {
   "name": "@wireservers/react-natives-pro",
   "version": "0.1.1",
-  "description": "Premium components for @wireservers/react-natives \u2014 DataGrid Pro, Scheduler, and date-range tooling",
+  "description": "Premium components for @wireservers-ui/react-natives \u2014 DataGrid Pro, Scheduler, and date-range tooling",
   "main": "src/index.ts",
   "types": "src/index.ts",
   "files": [
@@ -32,7 +32,7 @@
     "@noble/hashes": "^1.8.0"
   },
   "peerDependencies": {
-    "@wireservers/react-natives": ">=2.2.0",
+    "@wireservers-ui/react-natives": ">=2.1.3",
     "nativewind": ">=4.0.0",
     "react": ">=18.0.0",
     "react-native": ">=0.72.0",

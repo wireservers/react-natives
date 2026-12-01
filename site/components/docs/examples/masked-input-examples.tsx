@@ -3,7 +3,7 @@ import { View, Text } from 'react-native';
 import { ExampleSection } from '../example-section';
 import { VariantPicker } from '../variant-picker';
 import { useExampleCode } from '../example-code-context';
-import { MaskedInput, MaskedInputField, MaskedInputReveal } from '@wireservers/react-natives';
+import { MaskedInput, MaskedInputField, MaskedInputReveal } from '@wireservers-ui/react-natives';
 
 const roleOptions = ['admin', 'support', 'viewer'];
 const durations = ['1500', '3000', '5000', '10000'];
@@ -16,7 +16,7 @@ export default function MaskedInputExamples() {
   const [value, setValue] = useState('sk_live_51Hx9QfakeKey');
   const [last, setLast] = useState('none');
 
-  useExampleCode(`import { MaskedInput, MaskedInputField, MaskedInputReveal } from '@wireservers/react-natives';
+  useExampleCode(`import { MaskedInput, MaskedInputField, MaskedInputReveal } from '@wireservers-ui/react-natives';
 
 export default function Example() {
   return (
